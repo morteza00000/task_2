@@ -1,0 +1,70 @@
+
+
+.wrap {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 115px;
+}
+
+
+.plan-card {
+  width: 300px;
+  height: 550px;
+  background: #fff7f7;
+  border: 1px solid #eef1f6;
+  border-radius: 24px;
+  padding: 26px 22px 22px;
+  box-shadow:
+    0 10px 25px rgba(17, 24, 39, 0.06),
+    0 2px 6px rgba(17, 24, 39, 0.04);
+  position: block;
+}
+
+
+.plan-name {
+  text-align: center;
+  font-weight: 700;
+  font-size: 18px;
+  color: #111827;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.price-number {
+  font-weight: 900;
+  font-size: 54px;
+  letter-spacing: -1px;
+}
+
+.period {
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+
+.features {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 20px;
+
+
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #e8eeff;
+  color: #1e40af;
+  border: 1px solid #dbe5ff;
+}
